@@ -1,55 +1,91 @@
-Linux Server Monitoring 
 
-Project Overview
-Linux server monitoring is a beginner-friendly Bash scripting project designed to monitor basic Linux system infromation and generate automed log reports. 
+# Linux Server Monitoring
 
-Features
-Display current date and time
-Shows hostname and current user
-Displays system uptime and CPU load averages
-Monitors RAM usage 
-Checks disk space usage
-Generates timestamped log files 
-Saves monitoring reports automatically
+A Bash-based Linux server monitoring tool that tracks system resource usage, generates timestamped log reports, and displays alerts when memory or disk usage reaches a defined threshold.
 
-Technologies Used
-Linux (Ubuntu)
-Bash scripting 
-Windows Subsystem for Linux(WSL)
+## Project Overview
 
-Project Structure
+This project demonstrates basic Linux system administration, Bash scripting, resource monitoring, and log management.
+
+## Technologies Used
+
+- Linux (Ubuntu)
+- Bash Scripting
+- Windows Subsystem for Linux (WSL)
+- Git and GitHub
+
+## Features
+
+- Monitors RAM usage.
+- Monitors disk usage.
+- Generates timestamped log files.
+- Displays resource usage alerts.
+- Uses configurable warning thresholds (80% by default).
+- Stores monitoring reports in the logs directory.
+
+## Project Structure
+
+```text
 linux-server-monitoring/
 ├── monitor.sh
 ├── README.md
-└── logs/
+├── logs/
+└── evidence/
+```
 
-How To Run 
+## How to Run
 
-Clone the repository: 
-git clone YOUR_GITHUB_REPOSITORY_URL
+Clone the repository:
 
-
+```bash
+git clone https://github.com/ajnaselman1/linux-server-monitoring-.git
+```
 
 Navigate to the project directory:
 
-cd linux-server-monitoring
+```bash
+cd linux-server-monitoring-
+```
+
+Make the script executable:
+
+```bash
+chmod +x monitor.sh
+```
 
 Run the monitoring script:
 
-bash monitor.sh
+```bash
+./monitor.sh
+```
 
-Log Reports
+## Resource Usage Alerts
 
-Each execution generates a timestamped log file inside the logs/ directory.
+The script uses an 80% threshold for both memory and disk usage.
+
+- Normal usage: Displays a normal status message.
+- High usage: Displays a warning message.
+
+## Log Reports
+
+Each execution generates a timestamped log file inside the `logs/` directory.
 
 Example:
 
+```text
 logs/monitor_20261207_173502.log
+```
 
-Project Goals
+## Learning Objectives
 
-The goal of this project is to develop practical Linux administration and Bash scripting skills while learning basic server monitoring and log management
+- Linux command-line fundamentals
+- Bash scripting
+- System resource monitoring
+- Log file management
+- Git version control
+- GitHub project management
 
-Author 
+## Author
 
-Ajna Selman 
+Ajna Selman
+
